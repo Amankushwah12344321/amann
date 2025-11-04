@@ -1,0 +1,302 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+}
+
+.container {
+    max-width: 1270px;
+    width: 100%;
+    margin: auto;
+    padding: 0 15px;
+}
+
+.header {
+    width: 100%;
+    float: left;
+    background-image: url(../images/banner-bg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.header-2 {
+    width: 100%;
+    float: left;
+    display: flex;
+    align-items: center;
+    padding: 10px 0;
+}
+
+.menu {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+}
+
+.menu ul li {
+    display: inline-block;
+}
+
+.menu ul {
+    padding: 0;
+}
+
+.menu ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+}
+
+.mobile-menu {
+    display: none;
+    font-size: 20px;
+    margin-left: auto;
+    color: white;
+}
+
+.banner h1 {
+    font-size: 100px;
+    margin: 0;
+    color: white;
+    padding-top: 140px;
+}
+
+.banner-text {
+    width: 100%;
+    float: left;
+    display: flex;
+    align-items: center;
+    position: relative;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+.banner-text p {
+    width: 35%;
+    color: #edebeb;
+    font-size: 18px;
+}
+
+.banner-text button {
+    width: 190px;
+    height: 50px;
+    cursor: pointer;
+    font-size: 17px;
+    background: #d1964d;
+    color: white;
+    border: 0;
+    font-weight: bold;
+    position: absolute;
+    right: 70px;
+
+}
+
+marquee {
+    margin-bottom: 180px;
+}
+
+marquee p {
+    color: white;
+    font-weight: bold;
+    font-size: 40px;
+}
+
+marquee div {
+    width: 23%;
+    display: inline-block;
+}
+
+.music {
+    width: 100%;
+    float: left;
+    background: #f1f0ec;
+    padding: 0 90px;
+}
+
+.music-img {
+    width: 30%;
+    float: left;
+}
+
+.music-audio {
+    width: 70%;
+    float: left;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    padding-left: 20px;
+}
+
+.music-img-2 {
+    width: 100%;
+    float: left;
+    margin-bottom: -7px;
+}
+
+.music-img-2 img {
+    width: 100%;
+}
+
+.music-audio audio {
+    width: 90%;
+}
+
+.music-00 {
+    width: 100%;
+    float: left;
+    background: white;
+    margin-top: -150px;
+    display: flex;
+    align-items: center;
+}
+
+.voice {
+    width: 100%;
+    float: left;
+    background: #f1f0ec;
+}
+
+.voice-00 {
+    width: 100%;
+    float: left;
+}
+
+.voice-img {
+    width: 50%;
+    float: left;
+}
+
+.voice-img-2 {
+    width: 100%;
+    float: left;
+    padding: 50px;
+}
+
+.voice-text {
+    width: 50%;
+    float: left;
+}
+
+.voice-text-2 {
+    width: 100%;
+    float: left;
+    padding: 90px 60px;
+}
+
+.voice-img-2 img {
+    width: 100%;
+}
+
+.voice-text-2 h1 {
+    font-size: 45px;
+}
+
+.voice-text-2 p {
+    color: #8d8a8a;
+}
+
+.voice-text-2 button {
+    width: 180px;
+    height: 50px;
+    background: black;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    border: 0;
+    margin-top: 20px;
+}
+
+@media screen and (max-width: 992px) {
+
+    marquee div {
+        width: 40%;
+    }
+
+    .mobile-menu {
+        display: block !important;
+    }
+
+    .voice-text {
+        width: 100%;
+    }
+
+    .voice-img {
+        width: 100%;
+    }
+
+    .menu {
+        height: 0;
+        overflow: hidden;
+        transition: 0.4s;
+        position: absolute;
+        top: 50px;
+        background: #d1964d;
+        z-index: 99;
+        width: 100%;
+        left: 0;
+        display: block;
+    }
+
+    .menu.show {
+        height: 100vh;
+    }
+
+    .menu ul li {
+        display: flex;
+    }
+
+    .menu ul li:hover {
+        background: #cd8c3c;
+    }
+
+}
+
+@media screen and (max-width: 767px) {
+    marquee div {
+        width: 50%;
+    }
+
+    .banner-text {
+        justify-content: left;
+    }
+
+    marquee {
+        margin-top: 100px;
+    }
+
+    .banner-text button {
+        left: 0;
+        bottom: -70px;
+    }
+
+    .banner-text p {
+        width: 100%;
+    }
+
+    .banner h1 {
+        font-size: 60px;
+    }
+
+    .audio-text h2 {
+        margin: 0;
+    }
+
+    .audio-text p {
+        margin: 0;
+    }
+
+    .music {
+        padding: 0;
+    }
+
+    .music-00 {
+        margin-top: -70px;
+    }
+
+
+}
